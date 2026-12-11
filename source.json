@@ -33,15 +33,15 @@
     {
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "name": "WQ Files",
-      "version": "0.9.50",
-      "versionDate": "2026-12-07T19:05:23Z",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+      "version": "0.9.51",
+      "versionDate": "2026-12-10T17:56:22Z",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "developerName": "kolbicz",
-      "size": 3618141,
+      "size": 3678660,
       "minOSVersion": "26.0",
       "localizedDescription": "iOS 26/27 免越狱文件浏览器、应用数据管理与缓存清理工具，基于 worse_query 沙盒技术，无需内核漏洞。可浏览各 App 数据容器、App Group、扩展与守护进程目录；内置 Plist 编辑器、十六进制查看/编辑器、SQLite 查看与编辑、媒体播放器、ZIP 压缩解压、应用数据备份/恢复与缓存清理，支持快捷指令操作与 Wi-Fi 局域网传输。",
-      "versionDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\nWorse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Backups now need **Allow Shortcuts to Read Files** in Settings, which is off. Copy and Move need it too, together with **Allow Shortcuts to Change Files**. Shortcuts that only clean caches, back up or restore are not affected.\n\nNew\n\n- **30 new languages:** Bengali, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indone…"
+      "versionDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\nWorse Query Files 0.9.51\n\nPick the right icon for sideloaded apps, replace files from Wi-Fi Sharing, App Store icons from your language's store, and a round of fixes for SQLite databases, Wi-Fi Sharing and unsaved edits.\n\nNew\n\n- **Choose Icon:** long-press an app in **Apps** → **Choose Icon…**, search the App Store and pick the app whose icon it should show. Made for sideloaded apps re-signed under another bundle ID. **Reset Icon** goes back. Works with **App Store Icons** off too; nothing is sent until you tap **Search**, and then only the search text.\n- **Wi-Fi Sharing: Replace Existing Files.** With **Allow Uploads** on, a second switch lets an upload replace the file with the same name instead of saving it as \"name 2\". The old file is…"
     },
     {
       "bundleIdentifier": "com.zhangx16.WeBox",
