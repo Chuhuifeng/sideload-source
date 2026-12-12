@@ -33,15 +33,15 @@
     {
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "name": "WQ Files",
-      "version": "0.9.51",
-      "versionDate": "2026-12-10T17:56:22Z",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
+      "version": "0.9.63",
+      "versionDate": "2026-12-12T20:11:37Z",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "developerName": "kolbicz",
-      "size": 3678660,
+      "size": 3775340,
       "minOSVersion": "26.0",
       "localizedDescription": "iOS 26/27 免越狱文件浏览器、应用数据管理与缓存清理工具，基于 worse_query 沙盒技术，无需内核漏洞。可浏览各 App 数据容器、App Group、扩展与守护进程目录；内置 Plist 编辑器、十六进制查看/编辑器、SQLite 查看与编辑、媒体播放器、ZIP 压缩解压、应用数据备份/恢复与缓存清理，支持快捷指令操作与 Wi-Fi 局域网传输。",
-      "versionDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\nWorse Query Files 0.9.51\n\nPick the right icon for sideloaded apps, replace files from Wi-Fi Sharing, App Store icons from your language's store, and a round of fixes for SQLite databases, Wi-Fi Sharing and unsaved edits.\n\nNew\n\n- **Choose Icon:** long-press an app in **Apps** → **Choose Icon…**, search the App Store and pick the app whose icon it should show. Made for sideloaded apps re-signed under another bundle ID. **Reset Icon** goes back. Works with **App Store Icons** off too; nothing is sent until you tap **Search**, and then only the search text.\n- **Wi-Fi Sharing: Replace Existing Files.** With **Allow Uploads** on, a second switch lets an upload replace the file with the same name instead of saving it as \"name 2\". The old file is…"
+      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\nWorse Query Files 0.9.63\n\nClearer help when the Siri Shortcuts service behind hotd0g stops working, a selection toolbar that fits in every language, and a long list of fixes from a code review: restores, moves, cache cleaning, the editors and Wi-Fi Sharing.\n\nNew\n\n- **Favorites at the top:** in the new design, the Favorites heading has a menu with **Show at the Top**, which moves Favorites above Containers.\n- **Wi-Fi Sharing lockout:** wrong passwords in a row lock the browser out for longer each time, and each address can hold at most 8 connections.\n\nChanged\n\n- **hotd0g's \"connection failed\" says what to do:** error 4097 (and the EPERM refusal from iOS 15) mean the Siri Shortcuts service isn't running or is stuck, not that the signature is wr…"
     },
     {
       "bundleIdentifier": "com.zhangx16.WeBox",
